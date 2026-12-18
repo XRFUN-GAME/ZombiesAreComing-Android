@@ -1,8 +1,8 @@
 {
 "schema": 1,
 "processor_revision": "il2cpp-prebuild-v6",
-"il2cpp_so_sha256": "96cbf693a6b01f369aab6829f9a0fd184dc01e1f760d373c56c273fc3aefa0a6",
-"global_metadata_sha256": "416ba0b0f8710f647deb10aa7eb5dcc8d22695294fb046fc9e484d3989c4418c",
+"il2cpp_so_sha256": "58d9d5c1cdaa0a4f15f50889aca34f564936a2f73bf667d06f691d4fa6d7c00e",
+"global_metadata_sha256": "f2d3b5286e57429af503401ba5c75c92318ebe5b571d009db203722890e9d3b0",
 "unity_version": "6000.0.49f1",
 "unity_template_version": "19",
 "ndk_version": "27.2.12479018",
@@ -12,10 +12,10 @@
 {"name": "libPicoAmbisonicDecoder.so", "sha256": "a90306834e8200e419b8786944b112129e2193b302544bc8b2ea6df340dcb8d4"},
 {"name": "libPicoAudioRouter.so", "sha256": "8815989163d1b09f78c575eea7b8e0646d13ec4a81fa36ba6d565907b5153869"},
 {"name": "libPicoAudioSDKUnityNativePlugin.so", "sha256": "347d5f94c94774e181ab1649257c36e2169c6e786342da6a3041bd3e16172449"},
-{"name": "lib_burst_generated.so", "sha256": "debf8cc59e61a2e52c5de016b0efe996501f0cdd19b45ef41282150174c23dc2"},
-{"name": "libil2cpp.so", "sha256": "96cbf693a6b01f369aab6829f9a0fd184dc01e1f760d373c56c273fc3aefa0a6"},
+{"name": "lib_burst_generated.so", "sha256": "187e015e1eba41c5fcc32fe07c7e6071a48636dd7fce408cd4b561195a9e14b1"},
+{"name": "libil2cpp.so", "sha256": "58d9d5c1cdaa0a4f15f50889aca34f564936a2f73bf667d06f691d4fa6d7c00e"},
 {"name": "libmain.so", "sha256": "3172b7ca8f8c0be917ece853dd1f39b50a1c8ba34b187b9248a066b8f8e09765"},
-{"name": "libunity.so", "sha256": "8c1bf988e37496109b8122944d8af4afa91424f90b7da0ef8295f558e54615ac"}
+{"name": "libunity.so", "sha256": "def1252f5149d467bb66b6d989064b6f5af9d540db1f1c21ddd37ee8bb8a2f44"}
 ],
-"generated_at": "2026-11-23T01:46:46Z"
+"generated_at": "2026-12-18T10:31:33Z"
 }

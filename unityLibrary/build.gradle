@@ -149,4 +149,7 @@ android {
             jni.srcDirs = ["src/main/Il2CppOutputProject"]
         }
     }
-}
+}
+
+// VibeLab: IL2CPP 已预编译（libil2cpp.so 随工程提交，见 .vibelab-prebuilt.json），按平台要求禁用现场编译
+tasks.named('buildIl2Cpp').configure { enabled = false }
