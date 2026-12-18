@@ -14,3 +14,9 @@ unityLibrary/build/
 *.iml
 .cxx/
 .externalNativeBuild/
+
+# IL2CPP 生成的中间源码（756MB，可由 Unity 重新导出；libil2cpp.so 已预编译入库）
+unityLibrary/src/main/Il2CppOutputProject/
+
+# Burst 调试符号（DoNotShip）
+*_BurstDebugInformation_DoNotShip/

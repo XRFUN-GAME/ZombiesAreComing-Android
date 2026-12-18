@@ -60,7 +60,6 @@
     <meta-data android:name="pvr.SelfAdaptiveSharpening" android:value="0" />
     <meta-data android:name="pvr.app.secure_mr" android:value="0" />
     <meta-data android:name="handtracking" android:value="1" />
-    <meta-data android:name="controller" android:value="1" />
   </application>
   <uses-permission android:name="android.permission.WRITE_SETTINGS" />
   <uses-permission android:name="com.picovr.permission.HAND_TRACKING" />
