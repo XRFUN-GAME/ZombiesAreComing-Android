@@ -7,7 +7,7 @@ dependencies {
 }
 
 android {
-    namespace "com.xrfun.morisinglegame"
+    namespace "com.xrfun.morigame"
     ndkPath "D:/Unity/6000.0.49f1/Editor/Data/PlaybackEngines/AndroidPlayer/NDK"
     ndkVersion "27.2.12479018"
     compileSdk 35
@@ -19,8 +19,8 @@ android {
     }
 
     defaultConfig {
-        applicationId "com.xrfun.morisinglegame"
-        versionName "1.1.1"
+        applicationId "com.xrfun.morigame"
+        versionName "1.1.2"
         minSdk 29
         targetSdk 35
         versionCode 1
